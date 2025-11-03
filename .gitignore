@@ -1,0 +1,69 @@
+# Visual Studio build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+
+# Visual Studio intermediate files
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+*.tlog/
+*.idb
+*.pch
+*.lastbuildstate
+*.recipe
+
+# Visual Studio user-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache/options directory
+.vs/
+
+# Compiled files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+
+# Output files
+output*
+*.enc
+*.txt
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# IntelliSense database
+.vscode/
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio backup files
+*~
+*.suo
+*.user
+*.sdf
+
